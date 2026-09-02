@@ -3,26 +3,26 @@ Aruba;ABW;LAM;LAM
 Afghanistan;AFG;OAS;OAS
 Angola;AGO;SSA;SSA
 Anguilla;AIA;LAM;LAM
-Aland Islands;ALA;EUR;EUR
+Aland Islands;ALA;EUN;EUR
 Albania;ALB;NEU;NEU
 Andorra;AND;NEU;NEU
 United Arab Emirates;ARE;MEA;MEA
-Argentina;ARG;ARG;LAM
+Argentina;ARG;LAM;LAM
 Armenia;ARM;REF;REF
 American Samoa;ASM;OAS;OAS
 Antarctica;ATA;LAM;LAM
 French Southern Territories;ATF;OAS;OAS
 Antigua and Barbuda;ATG;LAM;LAM
-Australia;AUS;AUS;CAZ
-Austria;AUT;EUR;EUR
+Australia;AUS;CAZ;CAZ
+Austria;AUT;EUW;EUR
 Azerbaijan;AZE;REF;REF
 Burundi;BDI;SSA;SSA
-Belgium;BEL;EUR;EUR
+Belgium;BEL;EUW;EUR
 Benin;BEN;SSA;SSA
 Bonaire, Sint Eustatius and Saba;BES;LAM;LAM
 Burkina Faso;BFA;SSA;SSA
 Bangladesh;BGD;OAS;OAS
-Bulgaria;BGR;EUR;EUR
+Bulgaria;BGR;EUC;EUR
 Bahrain;BHR;MEA;MEA
 Bahamas;BHS;LAM;LAM
 Bosnia and Herzegovina;BIH;NEU;NEU
@@ -31,14 +31,14 @@ Belarus;BLR;REF;REF
 Belize;BLZ;LAM;LAM
 Bermuda;BMU;LAM;LAM
 Bolivia, Plurinational State of;BOL;LAM;LAM
-Brazil;BRA;BRA;LAM
+Brazil;BRA;LAM;LAM
 Barbados;BRB;LAM;LAM
 Brunei Darussalam;BRN;OAS;OAS
 Bhutan;BTN;OAS;OAS
 Bouvet Island;BVT;LAM;LAM
 Botswana;BWA;SSA;SSA
 Central African Republic;CAF;SSA;SSA
-Canada;CAN;CAN;CAZ
+Canada;CAN;CAZ;CAZ
 Cocos (Keeling) Islands;CCK;OAS;OAS
 China;CHN;CHA;CHA
 Switzerland;CHE;NEU;NEU
@@ -56,39 +56,39 @@ Cuba;CUB;LAM;LAM
 Curacao;CUW;LAM;LAM
 Christmas Island;CXR;OAS;OAS
 Cayman Islands;CYM;LAM;LAM
-Cyprus;CYP;EUR;EUR
-Czech Republic;CZE;EUR;EUR
-Germany;DEU;EUR;EUR
+Cyprus;CYP;EUS;EUR
+Czech Republic;CZE;EUC;EUR
+Germany;DEU;DEU;EUR
 Djibouti;DJI;SSA;SSA
 Dominica;DMA;LAM;LAM
-Denmark;DNK;EUR;EUR
+Denmark;DNK;EUN;EUR
 Dominican Republic;DOM;LAM;LAM
 Algeria;DZA;MEA;MEA
 Ecuador;ECU;LAM;LAM
 Egypt;EGY;MEA;MEA
 Eritrea;ERI;SSA;SSA
 Western Sahara;ESH;MEA;MEA
-Spain;ESP;EUR;EUR
-Estonia;EST;EUR;EUR
-Ethiopia;ETH;ETH;SSA
-Finland;FIN;EUR;EUR
+Spain;ESP;EUS;EUR
+Estonia;EST;EUC;EUR
+Ethiopia;ETH;SSA;SSA
+Finland;FIN;EUN;EUR
 Fiji;FJI;OAS;OAS
 Falkland Islands (Malvinas);FLK;LAM;LAM
-France;FRA;EUR;EUR
-Faroe Islands;FRO;EUR;EUR
+France;FRA;EUW;EUR
+Faroe Islands;FRO;EUN;EUR
 Micronesia, Federated States of;FSM;OAS;OAS
 Gabon;GAB;SSA;SSA
-United Kingdom;GBR;EUR;EUR
+United Kingdom;GBR;EUN;EUR
 Georgia;GEO;REF;REF
-Guernsey;GGY;EUR;EUR
+Guernsey;GGY;EUN;EUR
 Ghana;GHA;SSA;SSA
-Gibraltar;GIB;EUR;EUR
+Gibraltar;GIB;EUN;EUR
 Guinea;GIN;SSA;SSA
 Guadeloupe;GLP;LAM;LAM
 Gambia;GMB;SSA;SSA
 Guinea-Bissau;GNB;SSA;SSA
 Equatorial Guinea;GNQ;SSA;SSA
-Greece;GRC;EUR;EUR
+Greece;GRC;EUS;EUR
 Grenada;GRD;LAM;LAM
 Greenland;GRL;NEU;NEU
 Guatemala;GTM;LAM;LAM
@@ -96,26 +96,26 @@ French Guiana;GUF;LAM;LAM
 Guam;GUM;OAS;OAS
 Guyana;GUY;LAM;LAM
 Hong Kong;HKG;CHA;CHA
-Heard Island and McDonald Islands;HMD;AUS;CAZ
+Heard Island and McDonald Islands;HMD;CAZ;CAZ
 Honduras;HND;LAM;LAM
-Croatia;HRV;EUR;EUR
+Croatia;HRV;EUC;EUR
 Haiti;HTI;LAM;LAM
-Hungary;HUN;EUR;EUR
-Indonesia;IDN;IDN;OAS
-Isle of Man;IMN;EUR;EUR
+Hungary;HUN;EUC;EUR
+Indonesia;IDN;OAS;OAS
+Isle of Man;IMN;EUN;EUR
 India;IND;IND;IND
 British Indian Ocean Territory;IOT;OAS;OAS
-Ireland;IRL;EUR;EUR
-Iran, Islamic Republic of;IRN;IRN;MEA
+Ireland;IRL;EUN;EUR
+Iran, Islamic Republic of;IRN;MEA;MEA
 Iraq;IRQ;MEA;MEA
 Iceland;ISL;NEU;NEU
 Israel;ISR;MEA;MEA
-Italy;ITA;EUR;EUR
+Italy;ITA;EUS;EUR
 Jamaica;JAM;LAM;LAM
-Jersey;JEY;EUR;EUR
+Jersey;JEY;EUN;EUR
 Jordan;JOR;MEA;MEA
 Japan;JPN;JPN;JPN
-Kazakhstan;KAZ;KAZ;REF
+Kazakhstan;KAZ;REF;REF
 Kenya;KEN;SSA;SSA
 Kyrgyzstan;KGZ;REF;REF
 Cambodia;KHM;OAS;OAS
@@ -131,9 +131,9 @@ Saint Lucia;LCA;LAM;LAM
 Liechtenstein;LIE;NEU;NEU
 Sri Lanka;LKA;OAS;OAS
 Lesotho;LSO;SSA;SSA
-Lithuania;LTU;EUR;EUR
-Luxembourg;LUX;EUR;EUR
-Latvia;LVA;EUR;EUR
+Lithuania;LTU;EUC;EUR
+Luxembourg;LUX;EUW;EUR
+Latvia;LVA;EUC;EUR
 Macao;MAC;CHA;CHA
 Saint Martin (French part);MAF;LAM;LAM
 Morocco;MAR;MEA;MEA
@@ -141,12 +141,12 @@ Monaco;MCO;NEU;NEU
 Moldova, Republic of;MDA;REF;REF
 Madagascar;MDG;SSA;SSA
 Maldives;MDV;OAS;OAS
-Mexico;MEX;MEX;LAM
+Mexico;MEX;LAM;LAM
 Marshall Islands;MHL;OAS;OAS
 Macedonia, the former Yugoslav Republic of;MKD;NEU;NEU
 Mali;MLI;SSA;SSA
-Malta;MLT;EUR;EUR
-Myanmar;MMR;MMR;OAS
+Malta;MLT;EUS;EUR
+Myanmar;MMR;OAS;OAS
 Montenegro;MNE;NEU;NEU
 Mongolia;MNG;OAS;OAS
 Northern Mariana Islands;MNP;OAS;OAS
@@ -160,35 +160,35 @@ Malaysia;MYS;OAS;OAS
 Mayotte;MYT;SSA;SSA
 Namibia;NAM;SSA;SSA
 New Caledonia;NCL;OAS;OAS
-Niger;NER;NER;SSA
+Niger;NER;SSA;SSA
 Norfolk Island;NFK;OAS;OAS
-Nigeria;NGA;NGA;SSA
+Nigeria;NGA;SSA;SSA
 Nicaragua;NIC;LAM;LAM
 Niue;NIU;OAS;OAS
-Netherlands;NLD;EUR;EUR
+Netherlands;NLD;EUW;EUR
 Norway;NOR;NEU;NEU
 Nepal;NPL;OAS;OAS
 Nauru;NRU;OAS;OAS
-New Zealand;NZL;AUS;CAZ
+New Zealand;NZL;CAZ;CAZ
 Oman;OMN;MEA;MEA
-Pakistan;PAK;PAK;OAS
+Pakistan;PAK;OAS;OAS
 Panama;PAN;LAM;LAM
 Pitcairn;PCN;OAS;OAS
 Peru;PER;LAM;LAM
 Philippines;PHL;OAS;OAS
 Palau;PLW;OAS;OAS
 Papua New Guinea;PNG;OAS;OAS
-Poland;POL;EUR;EUR
+Poland;POL;EUC;EUR
 Puerto Rico;PRI;LAM;LAM
 Korea, Democratic People's Republic of;PRK;OAS;OAS
-Portugal;PRT;EUR;EUR
+Portugal;PRT;EUS;EUR
 Paraguay;PRY;LAM;LAM
 Palestine, State of;PSE;MEA;MEA
 French Polynesia;PYF;OAS;OAS
 Qatar;QAT;MEA;MEA
 Reunion;REU;SSA;SSA
-Romania;ROU;EUR;EUR
-Russian Federation;RUS;RUS;REF
+Romania;ROU;EUC;EUR
+Russian Federation;RUS;REF;REF
 Rwanda;RWA;SSA;SSA
 Saudi Arabia;SAU;MEA;MEA
 Sudan;SDN;MEA;MEA
@@ -202,14 +202,14 @@ Sierra Leone;SLE;SSA;SSA
 El Salvador;SLV;LAM;LAM
 San Marino;SMR;NEU;NEU
 Somalia;SOM;SSA;SSA
-Saint Pierre and Miquelon;SPM;CAN;CAZ
+Saint Pierre and Miquelon;SPM;CAZ;CAZ
 Serbia;SRB;NEU;NEU
 South Sudan;SSD;SSA;SSA
 Sao Tome and Principe;STP;SSA;SSA
 Suriname;SUR;LAM;LAM
-Slovakia;SVK;EUR;EUR
-Slovenia;SVN;EUR;EUR
-Sweden;SWE;EUR;EUR
+Slovakia;SVK;EUC;EUR
+Slovenia;SVN;EUC;EUR
+Sweden;SWE;EUN;EUR
 Swaziland;SWZ;SSA;SSA
 Sint Maarten (Dutch part);SXM;LAM;LAM
 Seychelles;SYC;SSA;SSA
@@ -217,7 +217,7 @@ Syrian Arab Republic;SYR;MEA;MEA
 Turks and Caicos Islands;TCA;LAM;LAM
 Chad;TCD;SSA;SSA
 Togo;TGO;SSA;SSA
-Thailand;THA;THA;OAS
+Thailand;THA;OAS;OAS
 Tajikistan;TJK;REF;REF
 Tokelau;TKL;OAS;OAS
 Turkmenistan;TKM;REF;REF
@@ -225,12 +225,12 @@ Timor-Leste;TLS;OAS;OAS
 Tonga;TON;OAS;OAS
 Trinidad and Tobago;TTO;LAM;LAM
 Tunisia;TUN;MEA;MEA
-Turkey;TUR;TUR;NEU
+Turkey;TUR;NEU;NEU
 Tuvalu;TUV;OAS;OAS
 Taiwan, Province of China;TWN;CHA;CHA
 Tanzania, United Republic of;TZA;SSA;SSA
 Uganda;UGA;SSA;SSA
-Ukraine;UKR;UKR;REF
+Ukraine;UKR;REF;REF
 United States Minor Outlying Islands;UMI;OAS;OAS
 Uruguay;URY;LAM;LAM
 United States;USA;USA;USA
@@ -245,6 +245,6 @@ Vanuatu;VUT;OAS;OAS
 Wallis and Futuna;WLF;OAS;OAS
 Samoa;WSM;OAS;OAS
 Yemen;YEM;MEA;MEA
-South Africa;ZAF;ZAF;SSA
+South Africa;ZAF;SSA;SSA
 Zambia;ZMB;SSA;SSA
 Zimbabwe;ZWE;SSA;SSA

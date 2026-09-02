@@ -1,0 +1,250 @@
+X;CountryCode;RegionCode
+Aruba;ABW;CAM
+Afghanistan;AFG;OAS
+Angola;AGO;SSA
+Anguilla;AIA;CAM
+Aland Islands;ALA;EUR
+Albania;ALB;NEU
+Andorra;AND;NEU
+United Arab Emirates;ARE;MEA
+Argentina;ARG;SAM
+Armenia;ARM;REF
+American Samoa;ASM;ANZ
+Antarctica;ATA;SAM
+French Southern Territories;ATF;OAS
+Antigua and Barbuda;ATG;CAM
+Australia;AUS;ANZ
+Austria;AUT;EUR
+Azerbaijan;AZE;REF
+Burundi;BDI;SSA
+Belgium;BEL;EUR
+Benin;BEN;SSA
+Bonaire, Sint Eustatius and Saba;BES;CAM
+Burkina Faso;BFA;SSA
+Bangladesh;BGD;OAS
+Bulgaria;BGR;EUR
+Bahrain;BHR;MEA
+Bahamas;BHS;CAM
+Bosnia and Herzegovina;BIH;NEU
+Saint Barthelemy;BLM;CAM
+Belarus;BLR;REF
+Belize;BLZ;CAM
+Bermuda;BMU;CAM
+Bolivia, Plurinational State of;BOL;SAM
+Brazil;BRA;BRA
+Barbados;BRB;CAM
+Brunei Darussalam;BRN;OAS
+Bhutan;BTN;OAS
+Bouvet Island;BVT;SAM
+Botswana;BWA;SSA
+Central African Republic;CAF;SSA
+Canada;CAN;CAN
+Cocos (Keeling) Islands;CCK;ANZ
+China;CHN;CHA
+Switzerland;CHE;NEU
+Chile;CHL;SAM
+Cote d Ivoire;CIV;SSA
+Cameroon;CMR;SSA
+Congo, the Democratic Republic of the;COD;SSA
+Congo;COG;SSA
+Cook Islands;COK;ANZ
+Colombia;COL;SAM
+Comoros;COM;SSA
+Cape Verde;CPV;SSA
+Costa Rica;CRI;CAM
+Cuba;CUB;CAM
+Curacao;CUW;CAM
+Christmas Island;CXR;ANZ
+Cayman Islands;CYM;CAM
+Cyprus;CYP;EUR
+Czech Republic;CZE;EUR
+Germany;DEU;EUR
+Djibouti;DJI;SSA
+Dominica;DMA;CAM
+Denmark;DNK;EUR
+Dominican Republic;DOM;CAM
+Algeria;DZA;MEA
+Ecuador;ECU;SAM
+Egypt;EGY;MEA
+Eritrea;ERI;SSA
+Western Sahara;ESH;MEA
+Spain;ESP;EUR
+Estonia;EST;EUR
+Ethiopia;ETH;SSA
+Finland;FIN;EUR
+Fiji;FJI;ANZ
+Falkland Islands (Malvinas);FLK;SAM
+France;FRA;EUR
+Faroe Islands;FRO;EUR
+Micronesia, Federated States of;FSM;ANZ
+Gabon;GAB;SSA
+United Kingdom;GBR;EUR
+Georgia;GEO;REF
+Guernsey;GGY;EUR
+Ghana;GHA;SSA
+Gibraltar;GIB;EUR
+Guinea;GIN;SSA
+Guadeloupe;GLP;CAM
+Gambia;GMB;SSA
+Guinea-Bissau;GNB;SSA
+Equatorial Guinea;GNQ;SSA
+Greece;GRC;EUR
+Grenada;GRD;CAM
+Greenland;GRL;NEU
+Guatemala;GTM;CAM
+French Guiana;GUF;SAM
+Guam;GUM;ANZ
+Guyana;GUY;SAM
+Hong Kong;HKG;CHA
+Heard Island and McDonald Islands;HMD;ANZ
+Honduras;HND;CAM
+Croatia;HRV;EUR
+Haiti;HTI;CAM
+Hungary;HUN;EUR
+Indonesia;IDN;OAS
+Isle of Man;IMN;EUR
+India;IND;IND
+British Indian Ocean Territory;IOT;OAS
+Ireland;IRL;EUR
+Iran, Islamic Republic of;IRN;MEA
+Iraq;IRQ;MEA
+Iceland;ISL;NEU
+Israel;ISR;MEA
+Italy;ITA;EUR
+Jamaica;JAM;CAM
+Jersey;JEY;EUR
+Jordan;JOR;MEA
+Japan;JPN;JKO
+Kazakhstan;KAZ;REF
+Kenya;KEN;SSA
+Kyrgyzstan;KGZ;REF
+Cambodia;KHM;OAS
+Kiribati;KIR;ANZ
+Saint Kitts and Nevis;KNA;CAM
+Korea, Republic of;KOR;JKO
+Kuwait;KWT;MEA
+Lao People's Democratic Republic;LAO;OAS
+Lebanon;LBN;MEA
+Liberia;LBR;SSA
+Libya;LBY;MEA
+Saint Lucia;LCA;CAM
+Liechtenstein;LIE;NEU
+Sri Lanka;LKA;OAS
+Lesotho;LSO;SSA
+Lithuania;LTU;EUR
+Luxembourg;LUX;EUR
+Latvia;LVA;EUR
+Macao;MAC;CHA
+Saint Martin (French part);MAF;CAM
+Morocco;MAR;MEA
+Monaco;MCO;NEU
+Moldova, Republic of;MDA;NEU
+Madagascar;MDG;SSA
+Maldives;MDV;OAS
+Mexico;MEX;CAM
+Marshall Islands;MHL;ANZ
+Macedonia, the former Yugoslav Republic of;MKD;NEU
+Mali;MLI;SSA
+Malta;MLT;EUR
+Myanmar;MMR;OAS
+Montenegro;MNE;NEU
+Mongolia;MNG;OAS
+Northern Mariana Islands;MNP;ANZ
+Mozambique;MOZ;SSA
+Mauritania;MRT;SSA
+Montserrat;MSR;CAM
+Martinique;MTQ;CAM
+Mauritius;MUS;SSA
+Malawi;MWI;SSA
+Malaysia;MYS;OAS
+Mayotte;MYT;SSA
+Namibia;NAM;SSA
+New Caledonia;NCL;ANZ
+Niger;NER;SSA
+Norfolk Island;NFK;ANZ
+Nigeria;NGA;SSA
+Nicaragua;NIC;CAM
+Niue;NIU;ANZ
+Netherlands;NLD;EUR
+Norway;NOR;NEU
+Nepal;NPL;OAS
+Nauru;NRU;ANZ
+New Zealand;NZL;ANZ
+Oman;OMN;MEA
+Pakistan;PAK;OAS
+Panama;PAN;CAM
+Pitcairn;PCN;ANZ
+Peru;PER;SAM
+Philippines;PHL;OAS
+Palau;PLW;ANZ
+Papua New Guinea;PNG;ANZ
+Poland;POL;EUR
+Puerto Rico;PRI;CAM
+Korea, Democratic People's Republic of;PRK;OAS
+Portugal;PRT;EUR
+Paraguay;PRY;SAM
+Palestine, State of;PSE;MEA
+French Polynesia;PYF;ANZ
+Qatar;QAT;MEA
+Reunion;REU;SSA
+Romania;ROU;EUR
+Russian Federation;RUS;REF
+Rwanda;RWA;SSA
+Saudi Arabia;SAU;MEA
+Sudan;SDN;MEA
+Senegal;SEN;SSA
+Singapore;SGP;OAS
+South Georgia and the South Sandwich Islands;SGS;SAM
+Saint Helena, Ascension and Tristan da Cunha;SHN;SSA
+Svalbard and Jan Mayen;SJM;NEU
+Solomon Islands;SLB;ANZ
+Sierra Leone;SLE;SSA
+El Salvador;SLV;CAM
+San Marino;SMR;NEU
+Somalia;SOM;SSA
+Saint Pierre and Miquelon;SPM;CAN
+Serbia;SRB;NEU
+South Sudan;SSD;SSA
+Sao Tome and Principe;STP;SSA
+Suriname;SUR;SAM
+Slovakia;SVK;EUR
+Slovenia;SVN;EUR
+Sweden;SWE;EUR
+Swaziland;SWZ;SSA
+Sint Maarten (Dutch part);SXM;CAM
+Seychelles;SYC;SSA
+Syrian Arab Republic;SYR;MEA
+Turks and Caicos Islands;TCA;CAM
+Chad;TCD;SSA
+Togo;TGO;SSA
+Thailand;THA;OAS
+Tajikistan;TJK;REF
+Tokelau;TKL;ANZ
+Turkmenistan;TKM;REF
+Timor-Leste;TLS;OAS
+Tonga;TON;ANZ
+Trinidad and Tobago;TTO;CAM
+Tunisia;TUN;MEA
+Turkey;TUR;NEU
+Tuvalu;TUV;ANZ
+Taiwan, Province of China;TWN;CHA
+Tanzania, United Republic of;TZA;SSA
+Uganda;UGA;SSA
+Ukraine;UKR;NEU
+United States Minor Outlying Islands;UMI;ANZ
+Uruguay;URY;SAM
+United States;USA;USA
+Uzbekistan;UZB;REF
+Holy See (Vatican City State);VAT;NEU
+Saint Vincent and the Grenadines;VCT;CAM
+Venezuela, Bolivarian Republic of;VEN;SAM
+Virgin Islands, British;VGB;CAM
+Virgin Islands, U.S.;VIR;CAM
+Viet Nam;VNM;OAS
+Vanuatu;VUT;ANZ
+Wallis and Futuna;WLF;ANZ
+Samoa;WSM;ANZ
+Yemen;YEM;MEA
+South Africa;ZAF;SSA
+Zambia;ZMB;SSA
+Zimbabwe;ZWE;SSA
