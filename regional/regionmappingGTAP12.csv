@@ -1,0 +1,250 @@
+X;CountryCode;RegionCode
+Aruba;ABW;XCB
+Afghanistan;AFG;AFG
+Angola;AGO;AGO
+Anguilla;AIA;XCB
+Aland Islands;ALA;FIN
+Albania;ALB;ALB
+Andorra;AND;XER
+United Arab Emirates;ARE;ARE
+Argentina;ARG;ARG
+Armenia;ARM;ARM
+American Samoa;ASM;XOC
+Antarctica;ATA;XTW
+French Southern Territories;ATF;XTW
+Antigua and Barbuda;ATG;XCB
+Australia;AUS;AUS
+Austria;AUT;AUT
+Azerbaijan;AZE;AZE
+Burundi;BDI;BDI
+Belgium;BEL;BEL
+Benin;BEN;BEN
+Bonaire, Sint Eustatius and Saba;BES;XCB
+Burkina Faso;BFA;BFA
+Bangladesh;BGD;BGD
+Bulgaria;BGR;BGR
+Bahrain;BHR;BHR
+Bahamas;BHS;XCB
+Bosnia and Herzegovina;BIH;XER
+Saint Barthelemy;BLM;XCB
+Belarus;BLR;BLR
+Belize;BLZ;XCA
+Bermuda;BMU;XNA
+Bolivia, Plurinational State of;BOL;BOL
+Brazil;BRA;BRA
+Barbados;BRB;XCB
+Brunei Darussalam;BRN;BRN
+Bhutan;BTN;XSA
+Bouvet Island;BVT;XTW
+Botswana;BWA;BWA
+Central African Republic;CAF;CAF
+Canada;CAN;CAN
+Cocos (Keeling) Islands;CCK;AUS
+Switzerland;CHE;CHE
+Chile;CHL;CHL
+China;CHN;CHN
+Cote d Ivoire;CIV;CIV
+Cameroon;CMR;CMR
+Congo, the Democratic Republic of the;COD;COD
+Congo;COG;COG
+Cook Islands;COK;XOC
+Colombia;COL;COL
+Comoros;COM;COM
+Cape Verde;CPV;XWF
+Costa Rica;CRI;CRI
+Cuba;CUB;XCB
+Curacao;CUW;XCB
+Christmas Island;CXR;AUS
+Cayman Islands;CYM;XCB
+Cyprus;CYP;CYP
+Czech Republic;CZE;CZE
+Germany;DEU;DEU
+Djibouti;DJI;XEC
+Dominica;DMA;XCB
+Denmark;DNK;DNK
+Dominican Republic;DOM;DOM
+Algeria;DZA;DZA
+Ecuador;ECU;ECU
+Egypt;EGY;EGY
+Eritrea;ERI;XEC
+Western Sahara;ESH;XNF
+Spain;ESP;ESP
+Estonia;EST;EST
+Ethiopia;ETH;ETH
+Finland;FIN;FIN
+Fiji;FJI;XOC
+Falkland Islands (Malvinas);FLK;XSM
+France;FRA;FRA
+Faroe Islands;FRO;XER
+Micronesia, Federated States of;FSM;XOC
+Gabon;GAB;GAB
+United Kingdom;GBR;GBR
+Georgia;GEO;GEO
+Guernsey;GGY;XER
+Ghana;GHA;GHA
+Gibraltar;GIB;XER
+Guinea;GIN;GIN
+Guadeloupe;GLP;FRA
+Gambia;GMB;XWF
+Guinea-Bissau;GNB;XWF
+Equatorial Guinea;GNQ;GNQ
+Greece;GRC;GRC
+Grenada;GRD;XCB
+Greenland;GRL;XNA
+Guatemala;GTM;GTM
+French Guiana;GUF;XSM
+Guam;GUM;XOC
+Guyana;GUY;XSM
+Hong Kong;HKG;HKG
+Heard Island and McDonald Islands;HMD;AUS
+Honduras;HND;HND
+Croatia;HRV;HRV
+Haiti;HTI;HTI
+Hungary;HUN;HUN
+Indonesia;IDN;IDN
+Isle of Man;IMN;XER
+India;IND;IND
+British Indian Ocean Territory;IOT;XTW
+Ireland;IRL;IRL
+Iran, Islamic Republic of;IRN;IRN
+Iraq;IRQ;IRQ
+Iceland;ISL;XEF
+Israel;ISR;ISR
+Italy;ITA;ITA
+Jamaica;JAM;JAM
+Jersey;JEY;XER
+Jordan;JOR;JOR
+Japan;JPN;JPN
+Kazakhstan;KAZ;KAZ
+Kenya;KEN;KEN
+Kyrgyzstan;KGZ;KGZ
+Cambodia;KHM;KHM
+Kiribati;KIR;XOC
+Saint Kitts and Nevis;KNA;XCB
+Korea, Republic of;KOR;KOR
+Kuwait;KWT;KWT
+Lao People's Democratic Republic;LAO;LAO
+Lebanon;LBN;LBN
+Liberia;LBR;XWF
+Libya;LBY;XNF
+Saint Lucia;LCA;XCB
+Liechtenstein;LIE;XEF
+Sri Lanka;LKA;LKA
+Lesotho;LSO;XSC
+Lithuania;LTU;LTU
+Luxembourg;LUX;LUX
+Latvia;LVA;LVA
+Macao;MAC;XEA
+Saint Martin (French part);MAF;XCB
+Morocco;MAR;MAR
+Monaco;MCO;XER
+Moldova, Republic of;MDA;XEE
+Madagascar;MDG;MDG
+Maldives;MDV;XSA
+Mexico;MEX;MEX
+Marshall Islands;MHL;XOC
+Macedonia, the former Yugoslav Republic of;MKD;XER
+Mali;MLI;MLI
+Malta;MLT;MLT
+Myanmar;MMR;XSE
+Montenegro;MNE;XER
+Mongolia;MNG;MNG
+Northern Mariana Islands;MNP;XOC
+Mozambique;MOZ;MOZ
+Mauritania;MRT;MRT
+Montserrat;MSR;XCB
+Martinique;MTQ;FRA
+Mauritius;MUS;MUS
+Malawi;MWI;MWI
+Malaysia;MYS;MYS
+Mayotte;MYT;XEC
+Namibia;NAM;NAM
+New Caledonia;NCL;XOC
+Niger;NER;NER
+Norfolk Island;NFK;AUS
+Nigeria;NGA;NGA
+Nicaragua;NIC;NIC
+Niue;NIU;XOC
+Netherlands;NLD;NLD
+Norway;NOR;NOR
+Nepal;NPL;NPL
+Nauru;NRU;XOC
+New Zealand;NZL;NZL
+Oman;OMN;OMN
+Pakistan;PAK;PAK
+Panama;PAN;PAN
+Pitcairn;PCN;XOC
+Peru;PER;PER
+Philippines;PHL;PHL
+Palau;PLW;XOC
+Papua New Guinea;PNG;XOC
+Poland;POL;POL
+Puerto Rico;PRI;PRI
+Korea, Democratic People's Republic of;PRK;XEA
+Portugal;PRT;PRT
+Paraguay;PRY;PRY
+Palestine, State of;PSE;PSE
+French Polynesia;PYF;XOC
+Qatar;QAT;QAT
+Reunion;REU;FRA
+Romania;ROU;ROU
+Russian Federation;RUS;RUS
+Rwanda;RWA;RWA
+Saudi Arabia;SAU;SAU
+Sudan;SDN;SDN
+Senegal;SEN;SEN
+Singapore;SGP;SGP
+South Georgia and the South Sandwich Islands;SGS;XSM
+Saint Helena, Ascension and Tristan da Cunha;SHN;XWF
+Svalbard and Jan Mayen;SJM;NOR
+Solomon Islands;SLB;XOC
+Sierra Leone;SLE;XWF
+El Salvador;SLV;SLV
+San Marino;SMR;XER
+Somalia;SOM;XEC
+Saint Pierre and Miquelon;SPM;XNA
+Serbia;SRB;SRB
+South Sudan;SSD;XEC
+Sao Tome and Principe;STP;STP
+Suriname;SUR;XSM
+Slovakia;SVK;SVK
+Slovenia;SVN;SVN
+Sweden;SWE;SWE
+Swaziland;SWZ;SWZ
+Sint Maarten (Dutch part);SXM;XCB
+Seychelles;SYC;XEC
+Syrian Arab Republic;SYR;SYR
+Turks and Caicos Islands;TCA;XCB
+Chad;TCD;TCD
+Togo;TGO;TGO
+Thailand;THA;THA
+Tajikistan;TJK;TJK
+Tokelau;TKL;XOC
+Turkmenistan;TKM;XSU
+Timor-Leste;TLS;XSE
+Tonga;TON;XOC
+Trinidad and Tobago;TTO;TTO
+Tunisia;TUN;TUN
+Turkey;TUR;TUR
+Tuvalu;TUV;XOC
+Taiwan, Province of China;TWN;TWN
+Tanzania, United Republic of;TZA;TZA
+Uganda;UGA;UGA
+Ukraine;UKR;UKR
+United States Minor Outlying Islands;UMI;XOC
+Uruguay;URY;URY
+United States;USA;USA
+Uzbekistan;UZB;UZB
+Holy See (Vatican City State);VAT;XER
+Saint Vincent and the Grenadines;VCT;XCB
+Venezuela, Bolivarian Republic of;VEN;VEN
+Virgin Islands, British;VGB;XCB
+Virgin Islands, U.S.;VIR;XCB
+Viet Nam;VNM;VNM
+Vanuatu;VUT;XOC
+Wallis and Futuna;WLF;XOC
+Samoa;WSM;XOC
+Yemen;YEM;XWS
+South Africa;ZAF;ZAF
+Zambia;ZMB;ZMB
+Zimbabwe;ZWE;ZWE
